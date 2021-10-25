@@ -1,5 +1,3 @@
-
-
 How secure is DigitalBankVault?
 > None is compared to our SuperEncryption Services in the world.
 
@@ -10,30 +8,29 @@ How secure is DigitalBankVault?
 
 **How do I know if it's a trusted private video conference?**
 > Effects of Immune to:
-● Interception
-● Cyber Espionage
-● Remote Hacking
-● Spyware Infection
-● Malware Infection
-● Forensic Data Extraction
-● Ransomware attacks
-● Electronic Surveillance 
+> * ● Interception
+> * ● Cyber Espionage
+> * ● Remote Hacking
+> * ● Spyware Infection
+> * ● Malware Infection
+> * ● Forensic Data Extraction
+> * ● Ransomware attacks
+> * ● Electronic Surveillance 
 
  
-* 보안 관련 기술적 문제는 단순히 디지털뱅크볼트를 믿어야 하는건가요?
+**Should we simply trust DigitalBankVault for security-related technical issues?**
+> ● Individual & Dedicated Set of Encryption Algorithms 
+> ● Privately Owned Peer to Peer Communication Tech 
+> ● Without any Servers involvement 
+> ● Based on the Anonymous Tech "White Fog"
+> ● No data ever registered on the device or elsewhere
+> ● Leaving No Digital Trace Online
+> ● No App to Download 
+> ● Working on all Devices: iMac, iPhones, iPads, Androids,Windows PCs & Laptops 
+> ● No Registration Needed
 
-● Individual & Dedicated Set of Encryption Algorithms 
-● Privately Owned Peer to Peer Communication Tech 
-● Without any Servers involvement 
-● Based on the Anonymous Tech "White Fog"
-● No data ever registered on the device or elsewhere
-● Leaving No Digital Trace Online
-● No App to Download 
-● Working on all Devices: iMac, iPhones, iPads, Androids,Windows PCs & Laptops 
-● No Registration Needed
 
-
-**My friend, who is a hacker, can decrypt Digital BankVault messages?**
+**My friend, who is a hacker, can decrypt DigitalBankVault messages?**
 > No Way! Try and test our SuperEncryption Encrygma Communication.
 
 
