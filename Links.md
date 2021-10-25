@@ -23,19 +23,19 @@ URL Links
 * > 📌 Bounty Program ;    https://github.com/DbankVault/Library/wiki/Bounty-Program
 * > 📌 DBV Technology;     https://github.com/DbankVault/Library/wiki/Vault-Encryption-Technology
 
-📌 OPENSEA      https://opensea.io/dbankvault
-📌 RARIBLE       https://rarible.com/dbank-vault 
-📌 GATHERTOWN https://gather.town/app/j66MC1JEuNFLmMhk/DigitalBank%20Vault
-📌 ZEPETO       
+* > 📌 OPENSEA      https://opensea.io/dbankvault
+* > 📌 RARIBLE       https://rarible.com/dbank-vault 
+* > 📌 GATHERTOWN https://gather.town/app/j66MC1JEuNFLmMhk/DigitalBank%20Vault
+* > 📌 ZEPETO       
 
-📌 Proposal      https://dbankvault.wixsite.com/dbankvault-proposal1 
-https://dbankvault.wixsite.com/dbankvault-proposal1/dbv-strategy-consulting
+* > 📌 Proposal      https://dbankvault.wixsite.com/dbankvault-proposal1 
+* > https://dbankvault.wixsite.com/dbankvault-proposal1/dbv-strategy-consulting
 
-📌 Order         https://www.digitalbankvault.com/order-the-digitalbank-vault
-📌 Trial Version  https://www.digitalbankvault.com/30-days-free
-📌 Blog           https://dbankvault.wixsite.com/dbankvault-blog
-📌 Naver Blog    https://blog.naver.com/dvault20 
-📌
+* > 📌 Order         https://www.digitalbankvault.com/order-the-digitalbank-vault
+* > 📌 Trial Version  https://www.digitalbankvault.com/30-days-free
+* > 📌 Blog           https://dbankvault.wixsite.com/dbankvault-blog
+* > 📌 Naver Blog    https://blog.naver.com/dvault20 
+* > 📌
 
 
 
