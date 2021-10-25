@@ -19,22 +19,23 @@ How secure is DigitalBankVault?
 
  
 **Should we simply trust DigitalBankVault for security-related technical issues?**
-> ● Individual & Dedicated Set of Encryption Algorithms 
-> ● Privately Owned Peer to Peer Communication Tech 
-> ● Without any Servers involvement 
-> ● Based on the Anonymous Tech "White Fog"
-> ● No data ever registered on the device or elsewhere
-> ● Leaving No Digital Trace Online
-> ● No App to Download 
-> ● Working on all Devices: iMac, iPhones, iPads, Androids,Windows PCs & Laptops 
-> ● No Registration Needed
+* >  Individual & Dedicated Set of Encryption Algorithms 
+* >  Privately Owned Peer to Peer Communication Tech 
+* >  Without any Servers involvement 
+* >  Based on the Anonymous Tech "White Fog"
+* >  No data ever registered on the device or elsewhere
+* >  Leaving No Digital Trace Online
+* >  No App to Download 
+* >  Working on all Devices: iMac, iPhones, iPads, Androids,Windows PCs & Laptops 
+* >  No Registration Needed
 
 
 **My friend, who is a hacker, can decrypt DigitalBankVault messages?**
 > No Way! Try and test our SuperEncryption Encrygma Communication.
 
 
-** Can DigitalBankVault protect you from everything?**
+
+**Can DigitalBankVault protect you from everything?**
 > Absolutely, it is protected from all the hacking. 
 
 
