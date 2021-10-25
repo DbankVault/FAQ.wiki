@@ -12,7 +12,7 @@ URL Links
 * > 📌 Web 1    ;         https://dbankvault.wixsite.com/dbank-vault
 
 
-* > 📌 ENCRYGMA     ;      htttps://www.encrygma.net
+* > 📌 ENCRYGMA     ;   htttps:/www.encrygma.net
 * > 📌 DigitalBankVault :  htttps://www.digitalbankvault.com
 * > 📌 Web 2    :          https://dbankvault.wixsite.com/dbv-vault
 * > 📌 Vault     :         https://www.digitalbank.capital/digitalbank-crypto-vault
@@ -22,6 +22,7 @@ URL Links
 * > 📌 Tutorial  :         https://www.digitalbankvault.com/the-digitalbank-vault-videos
 * > 📌 Bounty Program ;    https://github.com/DbankVault/Library/wiki/Bounty-Program
 * > 📌 DBV Technology;     https://github.com/DbankVault/Library/wiki/Vault-Encryption-Technology
+
 
 * > 📌 OPENSEA      https://opensea.io/dbankvault
 * > 📌 RARIBLE       https://rarible.com/dbank-vault 
