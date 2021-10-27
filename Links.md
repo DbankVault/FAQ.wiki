@@ -11,9 +11,9 @@ URL Links
 * > 📌 Wiki      ;        https://github.com/DbankVault/Library/wiki/DBankVault
 * > 📌 Web 1    ;         https://dbankvault.wixsite.com/dbank-vault
 
+📌 ENCRYGMA     ;   htttps:/www.encrygma.net
+📌 DigitalBankVault :  htttps:/www.digitalbankvault.com
 
-* > 📌 ENCRYGMA     ;   htttps:/www.encrygma.net
-* > 📌 DigitalBankVault :  htttps://www.digitalbankvault.com
 * > 📌 Web 2    :          https://dbankvault.wixsite.com/dbv-vault
 * > 📌 Vault     :         https://www.digitalbank.capital/digitalbank-crypto-vault
 * > 📌 Shop     :          https://www.digitalbank.global/
